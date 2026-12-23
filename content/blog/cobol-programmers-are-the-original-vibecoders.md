@@ -73,7 +73,7 @@ Dear reader, I challenge you to think: how many *testing sprinkles* should you g
 - SQLite itself.
 - A pacemaker.
 
-The amount of care and understanding you give to a project should reflect the importance of its reliability. Terence Tao offers a useful framework in [his blog post](https://terrytao.wordpress.com/2026/07/13/a-paper-diagram-visualizer/). He identifies five conditions that make a project well suited to LLM-generated code:
+The amount of care and understanding you give to a project should reflect the importance of its reliability. Terence Tao offers a useful framework in [his blog post](https://terrytao.wordpress.com/2026/07/16/two-more-apps-visualizing-the-zeta-process-and-the-motions-of-the-heavens/). He identifies five conditions that make a project well suited to LLM-generated code:
 
 1. **Not mission-critical.** The app is not a source of truth, so a small error rate is acceptable.
 2. **Stand-alone.** It will not become part of a larger codebase, so its technical debt is bounded.
